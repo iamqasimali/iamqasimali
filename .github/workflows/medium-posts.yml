@@ -1,0 +1,22 @@
+name: Latest Medium posts
+
+on:
+  schedule: # once a day
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pull the latest Medium posts into README.md
+        uses: gautamkrishnar/blog-post-workflow@v1
+        with:
+          feed_list: "https://medium.com/feed/@iamqasimalizahid"
+          max_post_count: 5
+          commit_message: "Update latest Medium posts"
