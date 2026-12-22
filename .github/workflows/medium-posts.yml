@@ -17,6 +17,6 @@ jobs:
       - name: Pull the latest Medium posts into README.md
         uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          feed_list: "https://medium.com/feed/@iamqasimalizahid"
+          feed_list: "https://medium.com/feed/@qasimali7566675"
           max_post_count: 5
           commit_message: "Update latest Medium posts"
