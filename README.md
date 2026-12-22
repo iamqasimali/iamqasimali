@@ -178,10 +178,11 @@ I'm a **Full Stack Web Developer** passionate about building **production-grade 
 ## ✍️ Latest on Medium
 
 <!-- BLOG-POST-LIST:START -->
-- [The Second Brain That Refuses to Trust Itself](https://medium.com/@qasimali7566675/the-second-brain-that-refuses-to-trust-itself-3867491172f6)
-- [OKF + RAG: Why the Future of AI Agent Knowledge Isn’t One or the Other](https://medium.com/@qasimali7566675/okf-rag-why-the-future-of-ai-agent-knowledge-isnt-one-or-the-other-772d853c50dc)
-- [LLM vs. SLM vs. FM: Choosing the Right AI Model for the Job](https://medium.com/@qasimali7566675/llm-vs-slm-vs-fm-choosing-the-right-ai-model-for-the-job-279837720ca0)
-- [Running Rails in the Cloud the Right Way: A Practical Guide to AWS ECS Fargate](https://medium.com/@qasimali7566675/running-rails-in-the-cloud-the-right-way-a-practical-guide-to-aws-ecs-fargate-0d8b68c47a15)
+- [The Second Brain That Refuses to Trust Itself](https://medium.com/@qasimali7566675/the-second-brain-that-refuses-to-trust-itself-3867491172f6?source=rss-add89a4726c9------2)
+- [OKF + RAG: Why the Future of AI Agent Knowledge Isn’t One or the Other](https://medium.com/@qasimali7566675/okf-rag-why-the-future-of-ai-agent-knowledge-isnt-one-or-the-other-772d853c50dc?source=rss-add89a4726c9------2)
+- [LLM vs. SLM vs. FM: Choosing the Right AI Model for the Job](https://medium.com/@qasimali7566675/llm-vs-slm-vs-fm-choosing-the-right-ai-model-for-the-job-279837720ca0?source=rss-add89a4726c9------2)
+- [Running Rails in the Cloud the Right Way: A Practical Guide to AWS ECS Fargate](https://medium.com/@qasimali7566675/running-rails-in-the-cloud-the-right-way-a-practical-guide-to-aws-ecs-fargate-0d8b68c47a15?source=rss-add89a4726c9------2)
+- [BeaverTail: The North Korean Malware Silently Hunting Developers](https://medium.com/@qasimali7566675/beavertail-the-north-korean-malware-silently-hunting-developers-d4288a0cd729?source=rss-add89a4726c9------2)
 <!-- BLOG-POST-LIST:END -->
 
 ➡️ [More articles on Medium](https://medium.com/@qasimali7566675)
