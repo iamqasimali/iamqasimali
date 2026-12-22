@@ -13,8 +13,8 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=iamqasimali&style=for-the-badge&color=blue" alt="Profile Views"/>
-  <a href="https://scan.iamqasimali.dev/scan?repo=iamqasimali/iamqasimali">
-    <img src="https://scan.iamqasimali.dev/badge/iamqasimali/iamqasimali.svg" alt="ShipSafe score" height="28"/>
+  <a href="https://shipsafe.iamqasimali.dev/scan?repo=iamqasimali/iamqasimali">
+    <img src="https://shipsafe.iamqasimali.dev/badge/iamqasimali/iamqasimali.svg" alt="ShipSafe score" height="28"/>
   </a>
 </div>
 <br/>
