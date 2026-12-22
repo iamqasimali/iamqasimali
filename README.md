@@ -13,6 +13,9 @@
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <img src="https://komarev.com/ghpvc/?username=iamqasimali&style=for-the-badge&color=blue" alt="Profile Views"/>
+  <a href="https://scan.iamqasimali.dev/scan?repo=iamqasimali/iamqasimali">
+    <img src="https://scan.iamqasimali.dev/badge/iamqasimali/iamqasimali.svg" alt="ShipSafe score" height="28"/>
+  </a>
 </div>
 <br/>
 <!-- Typing Animation -->
@@ -171,6 +174,19 @@ I'm a **Full Stack Web Developer** passionate about building **production-grade 
 </div>
 
 <br/>
+
+## ✍️ Latest on Medium
+
+<!-- BLOG-POST-LIST:START -->
+- [The Second Brain That Refuses to Trust Itself](https://medium.com/@qasimali7566675/the-second-brain-that-refuses-to-trust-itself-3867491172f6)
+- [OKF + RAG: Why the Future of AI Agent Knowledge Isn’t One or the Other](https://medium.com/@qasimali7566675/okf-rag-why-the-future-of-ai-agent-knowledge-isnt-one-or-the-other-772d853c50dc)
+- [LLM vs. SLM vs. FM: Choosing the Right AI Model for the Job](https://medium.com/@qasimali7566675/llm-vs-slm-vs-fm-choosing-the-right-ai-model-for-the-job-279837720ca0)
+- [Running Rails in the Cloud the Right Way: A Practical Guide to AWS ECS Fargate](https://medium.com/@qasimali7566675/running-rails-in-the-cloud-the-right-way-a-practical-guide-to-aws-ecs-fargate-0d8b68c47a15)
+<!-- BLOG-POST-LIST:END -->
+
+➡️ [More articles on Medium](https://medium.com/@qasimali7566675)
+
+---
 
 <!-- Projects Section -->
 ## 💼 Featured Projects
